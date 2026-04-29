@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #0a0a0b;
+  color: #e8e8ec;
+  min-height: 100%;
+}
+
+* { box-sizing: border-box; }
+
+::selection {
+  background: rgba(124, 92, 255, 0.35);
+  color: #fff;
+}
+
+input, textarea, select, button {
+  font: inherit;
+}
+
+textarea, input, select {
+  background: #0d0d10;
+  border: 1px solid #1f1f24;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #e8e8ec;
+  outline: none;
+  width: 100%;
+}
+
+textarea:focus, input:focus, select:focus {
+  border-color: #7c5cff;
+  box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.15);
+}
+
+button { cursor: pointer; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid transparent;
+  transition: all 120ms ease;
+}
+
+.btn-primary { background: #7c5cff; color: #fff; }
+.btn-primary:hover { background: #6a4be8; }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-ghost {
+  background: transparent;
+  color: #cfcfd6;
+  border-color: #2a2a31;
+}
+.btn-ghost:hover { background: #15151a; color: #fff; }
+
+.card {
+  background: #111114;
+  border: 1px solid #1f1f24;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  font-size: 11px;
+  border-radius: 999px;
+  background: rgba(124, 92, 255, 0.12);
+  color: #b6a4ff;
+  border: 1px solid rgba(124, 92, 255, 0.3);
+}
+
+pre {
+  background: #07070a;
+  border: 1px solid #1f1f24;
+  padding: 14px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #d6d6dc;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
